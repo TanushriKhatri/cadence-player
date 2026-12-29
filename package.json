@@ -31,13 +31,13 @@
     "tone": "^15.1.22"
   },
   "productName": "Riff",
-  "homepage": "https://github.com/rootscripts/riff",
+  "homepage": "https://github.com/TanushriKhatri/cadence-player",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rootscripts/riff.git"
+    "url": "git+https://github.com/TanushriKhatri/cadence-player.git"
   },
   "bugs": {
-    "url": "https://github.com/rootscripts/riff/issues"
+    "url": "https://github.com/TanushriKhatri/cadence-player/issues"
   },
   "build": {
     "appId": "io.github.rootscripts.riff",

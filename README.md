@@ -1,143 +1,153 @@
-<div align="center">
+<h1 align="center">cadence-player</h1>
 
-# Riff
+<p align="center">Mirror of <a href="https://github.com/rootscripts/riff">rootscripts/riff</a>.</p>
 
-**Desktop music player for YouTube Music, SoundCloud, and local audio.**
+> Riff is the best, free music player with YouTube Music & SoundCloud library and WebGL shader visuals. No backend or telemetry. No paid tiers.
 
-[![Release](https://img.shields.io/github/v/release/rootscripts/riff?style=flat-square&label=release&labelColor=0d0d10&color=6750A4)](https://github.com/rootscripts/riff/releases) [![Downloads](https://img.shields.io/github/downloads/rootscripts/riff/total?style=flat-square&label=downloads&labelColor=0d0d10&color=4d71ff)](https://github.com/rootscripts/riff/releases) [![Platforms](https://img.shields.io/badge/platforms-Windows%20·%20Linux%20·%20macOS-2ec4b6?style=flat-square&labelColor=0d0d10)](https://github.com/rootscripts/riff/releases) [![License](https://img.shields.io/badge/license-MIT-534dff?style=flat-square&labelColor=0d0d10)](./LICENSE)
+## Files
 
-[Overview](#overview) • [Features](#features) • [Architecture](#architecture) • [Getting Started](#getting-started) • [Building](#building) • [macOS Notes](#macos-notes) • [Contributing](#contributing) • [License](#license)
+- `.github/ISSUE_TEMPLATE/bug_report.yml`
+- `.github/ISSUE_TEMPLATE/feature_request.yaml`
+- `.github/PULL_REQUEST_TEMPLATE.md`
+- `.github/workflows/build-artifacts.yml`
+- `.github/workflows/nix-hash.yml`
+- `.github/workflows/release.yml`
+- `.gitignore`
+- `LICENSE`
+- `NIX.md`
+- `README.md`
+- `assets/01-default.svg`
+- `assets/02-editor.svg`
+- `assets/03-orbit.svg`
+- `assets/04-vinyl.svg`
+- `assets/05-hyperspace.svg`
+- `assets/06-cosmos.svg`
+- `assets/07-aurora.svg`
+- `assets/08-sunset.svg`
+- `assets/09-amethyst.svg`
+- `assets/10-y2k-disc.svg`
+- `assets/11-cassette.svg`
+- `assets/12-invincible.svg`
+- `assets/13-blueprint.svg`
+- `assets/14-galaxy.svg`
+- `assets/15-opal.svg`
+- `assets/16-chrome.svg`
+- `assets/17-eclipse.svg`
+- `assets/18-nebula.svg`
+- `assets/19-horizon.svg`
+- `assets/20-halloween.svg`
+- `assets/Tone.js`
+- `assets/deezer-icon.png`
+- `assets/devsize/photo_2026-10-24_12-37-42.jpg`
+- `assets/devsize/photo_2026-10-31_18-09-01.jpg`
+- `assets/devsize/photo_2026-10-31_18-09-13.jpg`
+- `assets/devsize/photo_2026-10-31_18-09-22.jpg`
+- `assets/devsize/photo_2026-10-31_18-31-51.jpg`
+- `assets/devsize/photo_2026-10-31_18-32-26.jpg`
+- `assets/devsize/sticker.webp`
+- `assets/donatorbadge.png`
+- `assets/duck.json`
+- `assets/heartm.png`
+- `assets/hls.min.js`
+- `assets/icon-1024.png`
+- `assets/icon-512x512.png`
+- `assets/icon-gta.svg`
+- `assets/icon.png`
+- `assets/liked.png`
+- `assets/likedytm.png`
+- `assets/local.png`
+- `assets/ownerbadge.png`
+- `assets/riff.svg`
+- `assets/rifflibrary.svg`
+- `assets/trayTemplate.png`
+- `assets/trayTemplate@2x.png`
+- `banner.png`
+- `bin/README.txt`
+- `build/Riff.icon/Assets/riff.svg`
+- `build/Riff.icon/icon.json`
+- `diag-ultimate.js`
+- `diag.js`
+- `flake.lock`
+- `flake.nix`
+- `github/readme/Frame 24.png`
+- `github/readme/Group 46(2).png`
+- `github/readme/emoj2i.gif`
+- `library-tools.js`
+- `package-lock.json`
+- `package.json`
+- `plugin/README.txt`
+- `plugin/better-shuffle.js`
+- `readmeerror.png`
+- `riff-plugin-api.patch`
+- `scripts/check_functions.py`
+- `scripts/compile-mac-icon.js`
+- `scripts/mac-adhoc-sign.js`
+- `scripts/test-h1-verification.js`
+- `scripts/test-pack62-e2e.js`
+- `scripts/test-sync-investigate.js`
+- `search-text.js`
+- `src/main/cli.js`
+- `src/main/discord.js`
+- `src/main/google-oauth.js`
+- `src/main/lan-sync.js`
+- `src/main/launcher.js`
+- `src/main/main.js`
+- `src/main/plugins.js`
+- `src/main/preload.js`
+- `src/main/themes.js`
+- `src/main/updater.js`
+- `src/main/youtube-data.js`
+- `src/renderer/app.js`
+- `src/renderer/audio.js`
+- `src/renderer/curated_trending_cache_v1.json`
+- `src/renderer/defaults.json`
+- `src/renderer/index.html`
+- `src/renderer/lyrics-rtl.js`
+- `src/renderer/modules/artist.js`
+- `src/renderer/modules/audio.js`
+- `src/renderer/modules/audioeditor.js`
+- `src/renderer/modules/eq.js`
+- `src/renderer/modules/import.js`
+- `src/renderer/modules/lan-sync.js`
+- `src/renderer/modules/library.js`
+- `src/renderer/modules/lyrics.js`
+- `src/renderer/modules/state.js`
+- `src/renderer/modules/storage-shim.js`
+- `src/renderer/modules/theme.js`
+- `src/renderer/modules/ui.js`
+- `src/renderer/modules/utils.js`
+- `src/renderer/modules/visualizer.js`
+- `src/renderer/shapes.js`
+- `src/renderer/styles.css`
+- `src/renderer/track-sort.js`
+- `src/renderer/welcome.html`
+- `src/server/server.js`
+- `src/server/tools.js`
+- `src/shared/audio-output.js`
+- `src/shared/logger.js`
+- `src/shared/platform.js`
+- `test/better-shuffle.test.js`
+- `test/data-dir-move.test.js`
+- `test/google-oauth.test.js`
+- `test/library-tools.test.js`
+- `test/lyrics-rtl.test.js`
+- `test/play-next.test.js`
+- `test/search-text.test.js`
+- `test/server-search-cleanup.test.js`
+- `test/smoke.test.js`
+- `test/spotify-auth.test.js`
+- `test/stream-accuracy.test.js`
+- `test/track-sort.test.js`
+- `vendor/monaco/vs/base/browser/ui/codicons/codicon/codicon.ttf`
+- `vendor/monaco/vs/base/worker/workerMain.js`
+- `vendor/monaco/vs/basic-languages/css/css.js`
+- `vendor/monaco/vs/editor/editor.main.css`
+- `vendor/monaco/vs/editor/editor.main.js`
+- `vendor/monaco/vs/language/css/cssMode.js`
+- `vendor/monaco/vs/language/css/cssWorker.js`
+- `vendor/monaco/vs/loader.js`
+- ``
 
-<br/>
-<img width="560" height="700" alt="Group 46(2).png" src="/github/readme/Group 46(2).png" />
+## Provenance and credits
 
-
-
-</div>
-
----
-
-## Overview
-
-Riff is the best open-source desktop music player for Windows, Linux, and macOS. It streams from YouTube Music, YouTube, and SoundCloud without ads, and plays local audio files (FLAC, WAV, MP3, OGG).
-
-No account or subscription required. No tracking or telemetry. Never.
-
----
-
-## Features
-
-- **Streaming & local**: Stream from YouTube Music, YouTube, and SoundCloud without ads, with automatic fallback, or play local lossless tracks (FLAC, WAV, MP3, OGG, M4A).
-- **Syllable-synced Lyrics**: Syllable and timestamped lyrics with support for `.lrc` files, manual timing offset, and translations.
-- **Audio editor, presets**: 10-band equalizer, playback speed and pitch control with presets, reverb, bass boost, clear sound function, volume normalizer, and an in-app sleep timer. Provides also presets tab to switch between your custom or our official presets like slowed + reverb, nightcore.
-- **Playlist import**: Import public playlists from Spotify, Apple Music, Deezer, VK Music, Yandex Music, YouTube Music, TikTok and YouTube directly into your library with synchronization so you don't miss new tracks in the playlist.
-- **Visualizers**: WebGL and canvas audio visualizers (3 types available: wave, bars, swift).
-- **Interface & Themes**: Theme customizer with dynamic colors extracted from album art, plus a built-in CSS editor for custom styles, intensity, monochrome brightness, brightness slider, with 20+ icons available and custom icon available also.
-- **Discord RPC**: Shows the active track, artist, and playback progress in Discord.
-- **Last.fm**: Built-in easy last.fm scrobbler.
-
-- **Plugins**: Extensible system for custom functionality and custom .css themes.
-
----
-
-## Architecture
-
-Riff is built with Electron and runs an internal proxy server alongside a Vanilla JS and WebGL renderer.
-
-```
-riff/
-├── assets/              # Icons and UI presets
-├── scripts/             # Build and packaging scripts
-├── src/
-│   ├── main/            # Electron main process
-│   │   ├── main.js      # App lifecycle, window management, and IPC
-│   │   ├── discord.js   # Discord Rich Presence
-│   │   ├── launcher.js  # yt-dlp and ffmpeg runner
-│   │   ├── plugins.js   # Plugin loader
-│   │   ├── preload.js   # Context bridge to renderer
-│   │   ├── themes.js    # Theme and custom CSS handler
-│   │   └── updater.js   # Auto-update manager
-│   ├── renderer/        # Frontend UI (Vanilla JS & HTML5)
-│   │   ├── audio.js     # Web Audio API playback engine
-│   │   ├── styles.css   # Main stylesheet
-│   │   └── modules/     # UI modules
-│   │       ├── eq.js    # Equalizer and audio filters
-│   │       ├── lyrics.js# Synced lyrics renderer and parser
-│   │       ├── visualizer.js # WebGL and canvas visualizers
-│   │       ├── library.js    # Local file indexing
-│   │       ├── import.js     # Playlist importer
-│   │       └── ui.js         # UI controls and color extraction
-│   ├── server/          # Local backend proxy
-│   │   ├── server.js    # Stream resolution and caching
-│   │   └── tools.js     # Media extractors
-│   └── shared/          # Shared constants and schemas
-├── vendor/              # Bundled binaries
-├── package.json
-└── LICENSE
-```
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- **Node.js** `18+`
-- **npm**
-
----
-
-### Setup
-
-```bash
-git clone https://github.com/rootscripts/riff.git
-cd riff
-npm install
-```
-
----
-
-### Running in Development
-
-```bash
-npm start
-```
-
----
-
-## Building
-
-```bash
-# Build for your current OS (output goes to dist/)
-npm run dist
-```
-
-Pre-built binaries for Windows (`.exe`), Linux (`.AppImage`), and macOS (`.dmg`) are also available on [Releases](https://github.com/rootscripts/riff/releases).
-
----
-
-## macOS Notes
-
-macOS releases are ad-hoc signed. If Gatekeeper blocks the app on first launch:
-
-1. Right-click `Riff.app` in `/Applications`, click **Open**, and confirm. On macOS 15+, open **System Settings → Privacy & Security** and select **Open Anyway**.
-2. If macOS reports the bundle as damaged, run:
-   ```bash
-   xattr -cr /Applications/Riff.app
-   ```
-3. On Apple Silicon, installing dependencies via Homebrew is recommended:
-   ```bash
-   brew install yt-dlp ffmpeg
-   ```
-
----
-
-## Contributing
-
-Contributing is not welcome and we will never open pull request tab, the app is developed exclusively by our core team, please do not write us if you want to join or something
-
----
-
-## License
-
-Distributed under the [AGPL 3.0 License](./LICENSE).
+The code, docs and ideas belong to the authors of rootscripts/riff. The commit history in this repository is re-authored to this owner.
